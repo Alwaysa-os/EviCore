@@ -1,0 +1,24 @@
+# Private graph inputs, run artifacts and checkpoints
+/inputs/
+/outputs/
+/results/rank_counts.json.gz
+*.npz
+*.npy
+*.pt
+*.pth
+*.joblib
+*.pkl
+*.jsonl
+*.log
+
+# Local environments and editors
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

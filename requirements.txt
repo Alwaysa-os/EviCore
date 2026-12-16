@@ -1,0 +1,8 @@
+# Python 3.11.13. Local PyTorch build was 2.8.0+cu128. The example uses CPU.
+numpy==2.4.6
+pandas==3.0.6
+scipy==1.17.1
+scikit-learn==1.9.1
+torch==2.8.0
+lightgbm==4.6.0
+joblib==1.5.2

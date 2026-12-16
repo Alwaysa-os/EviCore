@@ -1,0 +1,72 @@
+{
+  "42": {
+    "adaptation_mode": "inductive",
+    "core_threshold": -0.0001602873692225016,
+    "noncore_threshold": -5.365779396098183e-06,
+    "core_scale": 1.4,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 1.0,
+    "boundary_margin": 0.05720987431247651,
+    "temperature": 0.2860493715623825,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 0.3678228493043308,
+    "transport_scale": 1.0
+  },
+  "43": {
+    "adaptation_mode": "inductive",
+    "core_threshold": -0.0001715676042582686,
+    "noncore_threshold": -8.565483136265468e-05,
+    "core_scale": 1.2,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.5,
+    "boundary_margin": 0.023568832325801183,
+    "temperature": 0.1178441616290059,
+    "repair_focus": 1.0,
+    "repair_temperature": 0.35,
+    "core_trust": 0.2929723897798048,
+    "transport_scale": 1.0
+  },
+  "44": {
+    "adaptation_mode": "inductive",
+    "core_threshold": -0.00013053689511833053,
+    "noncore_threshold": -0.00014118876544239433,
+    "core_scale": 0.8,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.75,
+    "boundary_margin": 0.02920281839079371,
+    "temperature": 0.14601409195396853,
+    "repair_focus": 0.65,
+    "repair_temperature": 0.35,
+    "core_trust": 0.22030864496154032,
+    "transport_scale": 1.0
+  },
+  "45": {
+    "adaptation_mode": "inductive",
+    "core_threshold": -5.400240549253745e-05,
+    "noncore_threshold": -0.0001536995516312942,
+    "core_scale": 0.8,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.0,
+    "boundary_margin": 0.18196678555881207,
+    "temperature": 0.9098339277940604,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 0.2157592154210348,
+    "transport_scale": 1.0
+  },
+  "46": {
+    "adaptation_mode": "inductive",
+    "core_threshold": -3.1536473070621086e-05,
+    "noncore_threshold": -0.00042529996833681814,
+    "core_scale": 1.4,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.5,
+    "boundary_margin": 0.1635402952307653,
+    "temperature": 0.8177014761538264,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 0.17940199335548176,
+    "transport_scale": 1.0
+  }
+}

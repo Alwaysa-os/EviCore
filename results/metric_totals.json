@@ -1,0 +1,452 @@
+{
+  "dgraphfin": {
+    "Frozen": {
+      "42": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 126.39547328550773,
+        "pair_credit": 349684150.5,
+        "hits": 173
+      },
+      "43": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 126.03795366053274,
+        "pair_credit": 350026379.0,
+        "hits": 159
+      },
+      "44": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 121.91194403485721,
+        "pair_credit": 349375831.0,
+        "hits": 156
+      },
+      "45": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 121.00227991794618,
+        "pair_credit": 349169167.0,
+        "hits": 152
+      },
+      "46": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 125.96350375327471,
+        "pair_credit": 348835220.0,
+        "hits": 169
+      }
+    },
+    "No-core": {
+      "42": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 127.13664215065602,
+        "pair_credit": 349709809.0,
+        "hits": 165
+      },
+      "43": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 126.30370161379182,
+        "pair_credit": 350032703.5,
+        "hits": 163
+      },
+      "44": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 122.69800890633162,
+        "pair_credit": 349390381.5,
+        "hits": 162
+      },
+      "45": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 121.84817695653076,
+        "pair_credit": 349191206.0,
+        "hits": 161
+      },
+      "46": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 126.24649375235221,
+        "pair_credit": 348845334.5,
+        "hits": 165
+      }
+    },
+    "Core-only": {
+      "42": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.67062949419716,
+        "pair_credit": 349768096.0,
+        "hits": 179
+      },
+      "43": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.06318072215072,
+        "pair_credit": 350088370.5,
+        "hits": 177
+      },
+      "44": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 124.47369163355532,
+        "pair_credit": 349497282.0,
+        "hits": 161
+      },
+      "45": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 121.84362364393479,
+        "pair_credit": 349182627.5,
+        "hits": 155
+      },
+      "46": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.1717126287063,
+        "pair_credit": 348895120.5,
+        "hits": 176
+      }
+    },
+    "Final": {
+      "42": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.70580407994566,
+        "pair_credit": 349763699.0,
+        "hits": 183
+      },
+      "43": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.19372381419737,
+        "pair_credit": 350088471.5,
+        "hits": 179
+      },
+      "44": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 125.0763950660204,
+        "pair_credit": 349505028.5,
+        "hits": 162
+      },
+      "45": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 122.09827136670917,
+        "pair_credit": 349186358.5,
+        "hits": 157
+      },
+      "46": {
+        "n": 183840,
+        "positives": 2326,
+        "precision_sum": 128.25277500206792,
+        "pair_credit": 348896583.0,
+        "hits": 179
+      }
+    }
+  },
+  "elliptic": {
+    "Frozen": {
+      "42": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 849.7833594974559,
+        "pair_credit": 15790732.5,
+        "hits": 167
+      },
+      "43": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 851.0040350805181,
+        "pair_credit": 15710124.5,
+        "hits": 167
+      },
+      "44": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 849.5419264217946,
+        "pair_credit": 15736084.5,
+        "hits": 167
+      },
+      "45": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 848.2717790929462,
+        "pair_credit": 15743786.0,
+        "hits": 167
+      },
+      "46": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 848.1640927888895,
+        "pair_credit": 15756046.0,
+        "hits": 167
+      }
+    },
+    "No-core": {
+      "42": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 853.7978137014654,
+        "pair_credit": 15794225.5,
+        "hits": 167
+      },
+      "43": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 853.8063416338443,
+        "pair_credit": 15709296.5,
+        "hits": 167
+      },
+      "44": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 852.9278430513901,
+        "pair_credit": 15738540.0,
+        "hits": 167
+      },
+      "45": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 848.2717790929462,
+        "pair_credit": 15743786.0,
+        "hits": 167
+      },
+      "46": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 850.1899066135256,
+        "pair_credit": 15757359.0,
+        "hits": 167
+      }
+    },
+    "Core-only": {
+      "42": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 846.5512066799034,
+        "pair_credit": 15789991.0,
+        "hits": 164
+      },
+      "43": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 851.989207837995,
+        "pair_credit": 15709927.0,
+        "hits": 167
+      },
+      "44": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 852.0986593352551,
+        "pair_credit": 15733065.0,
+        "hits": 167
+      },
+      "45": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 850.4203604817195,
+        "pair_credit": 15744848.5,
+        "hits": 167
+      },
+      "46": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 849.6724149775628,
+        "pair_credit": 15756591.0,
+        "hits": 167
+      }
+    },
+    "Final": {
+      "42": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 851.1552241455449,
+        "pair_credit": 15793682.5,
+        "hits": 166
+      },
+      "43": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 854.3901064145649,
+        "pair_credit": 15709450.5,
+        "hits": 167
+      },
+      "44": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 854.8596320360506,
+        "pair_credit": 15735492.0,
+        "hits": 167
+      },
+      "45": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 850.4203604817195,
+        "pair_credit": 15744848.5,
+        "hits": 167
+      },
+      "46": {
+        "n": 16670,
+        "positives": 1083,
+        "precision_sum": 852.2499625998006,
+        "pair_credit": 15757638.0,
+        "hits": 167
+      }
+    }
+  },
+  "tfinance": {
+    "Frozen": {
+      "42": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 662.0989928886283,
+        "pair_credit": 10716703.0,
+        "hits": 159
+      },
+      "43": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 658.2092434609643,
+        "pair_credit": 10713801.0,
+        "hits": 159
+      },
+      "44": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 659.9824882807422,
+        "pair_credit": 10706177.0,
+        "hits": 159
+      },
+      "45": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 662.1903351953371,
+        "pair_credit": 10721377.5,
+        "hits": 159
+      },
+      "46": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 660.5434597719384,
+        "pair_credit": 10726305.0,
+        "hits": 159
+      }
+    },
+    "No-core": {
+      "42": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 665.7232502242231,
+        "pair_credit": 10717339.0,
+        "hits": 159
+      },
+      "43": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 664.3583992329516,
+        "pair_credit": 10716246.5,
+        "hits": 159
+      },
+      "44": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 664.8418205024111,
+        "pair_credit": 10706928.5,
+        "hits": 159
+      },
+      "45": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 665.6795912984718,
+        "pair_credit": 10721716.5,
+        "hits": 159
+      },
+      "46": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 664.4711465615585,
+        "pair_credit": 10725555.5,
+        "hits": 159
+      }
+    },
+    "Core-only": {
+      "42": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 663.2733822917828,
+        "pair_credit": 10717204.5,
+        "hits": 159
+      },
+      "43": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 660.0507893743821,
+        "pair_credit": 10715308.5,
+        "hits": 159
+      },
+      "44": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 661.0004530496008,
+        "pair_credit": 10706202.0,
+        "hits": 159
+      },
+      "45": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 663.1750270380003,
+        "pair_credit": 10722170.5,
+        "hits": 159
+      },
+      "46": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 661.0120586423606,
+        "pair_credit": 10723474.5,
+        "hits": 159
+      }
+    },
+    "Final": {
+      "42": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 666.2267463684881,
+        "pair_credit": 10717853.5,
+        "hits": 159
+      },
+      "43": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 664.7682003523802,
+        "pair_credit": 10717278.0,
+        "hits": 159
+      },
+      "44": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 665.1394795619053,
+        "pair_credit": 10707030.0,
+        "hits": 159
+      },
+      "45": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 666.0135000195913,
+        "pair_credit": 10722382.5,
+        "hits": 159
+      },
+      "46": {
+        "n": 15823,
+        "positives": 725,
+        "precision_sum": 663.674156002926,
+        "pair_credit": 10725283.5,
+        "hits": 159
+      }
+    }
+  }
+}

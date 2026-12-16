@@ -1,0 +1,72 @@
+{
+  "42": {
+    "adaptation_mode": "transductive",
+    "core_threshold": -0.15863062130426392,
+    "noncore_threshold": -0.0009760609946982449,
+    "core_scale": 1.4,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.75,
+    "boundary_margin": 0.0050001383208759355,
+    "temperature": 0.025000691604379677,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 1.0,
+    "transport_scale": 1.0
+  },
+  "43": {
+    "adaptation_mode": "transductive",
+    "core_threshold": -0.07616079043408752,
+    "noncore_threshold": 0.04406297906832124,
+    "core_scale": 1.0,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.25,
+    "boundary_margin": 0.018971204747839022,
+    "temperature": 0.025,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 1.0,
+    "transport_scale": 1.0
+  },
+  "44": {
+    "adaptation_mode": "transductive",
+    "core_threshold": -0.10304271871375632,
+    "noncore_threshold": 0.111537345933828,
+    "core_scale": 0.8,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.75,
+    "boundary_margin": 0.022071583968012565,
+    "temperature": 0.027589479960015706,
+    "repair_focus": 0.65,
+    "repair_temperature": 0.35,
+    "core_trust": 1.0,
+    "transport_scale": 1.0
+  },
+  "45": {
+    "adaptation_mode": "transductive",
+    "core_threshold": -0.006669726185177021,
+    "noncore_threshold": 0.0013190081845681147,
+    "core_scale": 1.2,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 1.0,
+    "boundary_margin": 0.007015036670936759,
+    "temperature": 0.03507518335468379,
+    "repair_focus": 0.0,
+    "repair_temperature": 0.35,
+    "core_trust": 0.9077142857142857,
+    "transport_scale": 1.0
+  },
+  "46": {
+    "adaptation_mode": "transductive",
+    "core_threshold": -0.13226900378515838,
+    "noncore_threshold": -0.0006010257708512922,
+    "core_scale": 0.8,
+    "core_gate_mode": "mandatory",
+    "noncore_scale": 0.25,
+    "boundary_margin": 0.01363012544669191,
+    "temperature": 0.025,
+    "repair_focus": 0.65,
+    "repair_temperature": 0.35,
+    "core_trust": 1.0,
+    "transport_scale": 1.0
+  }
+}
